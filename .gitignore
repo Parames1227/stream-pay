@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven (the backend/ folder already has one, but this is a good safety)
+target/
+*.jar
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
